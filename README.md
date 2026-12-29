@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Apex-run.PNG" alt="Apex Run 2026" width="340">
+  <img src="assests/images/Apex-run.PNG" alt="Apex Run 2026" width="340">
   <p><strong>National level marathon · Milagres College, Mangaluru · 10 May 2026</strong></p>
   <p>
     <a href="https://apexrun2026.in">apexrun2026.in</a> ·
