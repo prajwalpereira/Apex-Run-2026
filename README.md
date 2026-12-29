@@ -14,7 +14,7 @@ Event site for Apex Run 2026: race info, galleries, route map, and a registratio
 that writes to a Google Sheet. Around 2,500 runners across 3K, 5K and 10K.
 
 No framework, no build step, nothing to install. Three files do everything —
-`index.html`, `style.css`, `script.js`. Clone it, serve the folder, edit, refresh.
+`index.html`, `assets/css/style.css`, `assets/js/script.js`. Clone it, serve the folder, edit, refresh.
 
 ```bash
 python3 -m http.server 8000
